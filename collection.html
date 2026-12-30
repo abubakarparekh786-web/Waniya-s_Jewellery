@@ -1,0 +1,706 @@
+
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <title>Collection</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        .logo {
+            height: 100px;
+            width: 100px;
+            object-fit: contain;
+            color: #D4AF6A;
+        }
+
+        .nav {
+            background-color: #402718;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 10px 30px;
+            flex-wrap: wrap;
+        }
+
+        .nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            color: white;
+        }
+
+        .nav:hover {
+            color: black;
+        }
+
+        .btn {
+            border-radius: 20px;
+            color: #EEE5D8;
+            background-color: #402718;
+            border-color: #EEE5D8;
+            padding: 10px 22px;
+        }
+
+        .btn:hover {
+            background-color: white;
+            color: #302820;
+            border-color: #402718;
+        }
+
+        .main-heading {
+            padding-left: 29%;
+            font-size: 250%;
+            font-weight: 950;
+            font-family: 'Times New Roman', Times, serif;
+            color: white;
+        }
+
+        .main {
+            background-image: url(./con-ban.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 600px;
+            margin: 10px;
+        }
+
+        .main1-heading {
+            color: #EEE5D8;
+            font-size: 400%;
+            font-weight: 800;
+            font-family: 'Times New Roman', Times, serif;
+            padding-left: 25%;
+            padding-top: 10%;
+        }
+
+        .sub-heading {
+            color: white;
+            font-size: 170%;
+            font-weight: 800;
+            font-family: 'Times New Roman', Times, serif;
+            padding-left: 25%;
+        }
+
+        .btn-2 {
+            border-radius: 20px;
+            color: #EEE5D8;
+            background-color: #402718;
+            width: 10%;
+            border-color: #EEE5D8;
+            margin-left: 36%;
+            margin-top: 10px;
+        }
+
+        .btnn-2 {
+            border-radius: 20px;
+            color: #EEE5D8;
+            background-color: #402718;
+            width: 50%;
+            border-color: #EEE5D8;
+        }
+
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.6s ease-in-out;
+        }
+
+        .heading {
+            text-align: center;
+            color: #402718;
+            font-family: 'Times New Roman', Times, serif;
+            margin: 25px 0;
+        }
+
+        .card-title {
+            color: #402718;
+            font-family: 'Times New Roman', Times, serif;
+            margin-left: 10px;
+        }
+
+        .card-img-top:hover {
+            transform: scale(1.1);
+        }
+
+        .card {
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .footer {
+            background: #2B1A14;
+            color: #E8D9C8;
+            padding: 55px 7% 20px;
+            font-family: Arial, sans-serif;
+            margin-top: 10px;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+            gap: 40px;
+        }
+
+        .footer h2 {
+            color: #D6AD76;
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
+
+        .footer h3 {
+            color: #D6AD76;
+            font-size: 18px;
+            margin-bottom: 22px;
+        }
+
+        .footer p {
+            font-size: 14px;
+            line-height: 1.9;
+            color: #D5C5B5;
+        }
+
+        .footer-links a {
+            display: block;
+            color: #D5C5B5;
+            text-decoration: none;
+            margin-bottom: 13px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #D6AD76;
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #6B5140;
+            text-align: center;
+            margin-top: 45px;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            font-size: 13px;
+        }
+
+        /* Tablet Responsive */
+        @media (max-width: 991px) {
+
+            .nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .nav a {
+                margin: 5px 8px;
+                font-size: 16px;
+            }
+
+            .main {
+                height: 500px;
+            }
+
+            .main1-heading {
+                font-size: 350%;
+                padding-left: 15%;
+                padding-top: 12%;
+            }
+
+            .main-heading {
+                padding-left: 15%;
+                font-size: 230%;
+            }
+
+            .sub-heading {
+                padding-left: 15%;
+                font-size: 150%;
+            }
+
+            .btn-2 {
+                width: 20%;
+                margin-left: 15%;
+            }
+
+            .footer-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 767px) {
+
+            .logo {
+                width: 80px;
+                height: 80px;
+            }
+
+            .nav {
+                flex-direction: column;
+                padding: 15px 10px;
+            }
+
+            .nav a {
+                font-size: 16px;
+                margin: 5px;
+            }
+
+            .nav .btn {
+                padding: 8px 18px;
+            }
+
+            .main {
+                height: 400px;
+                margin: 5px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+
+            .main1-heading {
+                font-size: 250%;
+                padding: 0;
+                margin-bottom: 10px;
+            }
+
+            .main-heading {
+                font-size: 180%;
+                padding: 0;
+            }
+
+            .sub-heading {
+                font-size: 110%;
+                padding: 0 10px;
+            }
+
+            .btn-2 {
+                width: 35%;
+                margin: 15px 0 0;
+                padding: 6px;
+            }
+
+            .heading {
+                font-size: 28px;
+                margin: 25px 0;
+            }
+
+            .card-img-top {
+                height: 250px;
+            }
+
+            .card-title {
+                font-size: 20px;
+            }
+
+            .btnn-2 {
+                width: 100%;
+                padding: 7px;
+            }
+
+            .footer {
+                padding: 40px 25px 15px;
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr 1fr;
+                gap: 25px;
+            }
+
+        }
+
+        /* Small Mobile */
+        @media (max-width: 480px) {
+
+            .nav {
+                gap: 5px;
+            }
+
+            .nav a {
+                font-size: 14px;
+                margin: 4px;
+            }
+
+            .main {
+                height: 320px;
+            }
+
+            .main1-heading {
+                font-size: 210%;
+            }
+
+            .main-heading {
+                font-size: 150%;
+            }
+
+            .sub-heading {
+                font-size: 95%;
+            }
+
+            .btn-2 {
+                width: 45%;
+                font-size: 13px;
+            }
+
+            .heading {
+                font-size: 25px;
+            }
+
+            .card-img-top {
+                height: 220px;
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .footer h2 {
+                font-size: 27px;
+            }
+
+            .footer h3 {
+                margin-bottom: 12px;
+            }
+
+            .footer-bottom {
+                margin-top: 25px;
+            }
+
+        }
+
+        /* Extra Small Mobile */
+        @media (max-width: 360px) {
+
+            .nav a {
+                font-size: 13px;
+            }
+
+            .main {
+                height: 280px;
+            }
+
+            .main1-heading {
+                font-size: 180%;
+            }
+
+            .main-heading {
+                font-size: 130%;
+            }
+
+            .sub-heading {
+                font-size: 85%;
+            }
+
+            .btn-2 {
+                width: 50%;
+            }
+
+            .card-img-top {
+                height: 190px;
+            }
+
+            .heading {
+                font-size: 22px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav class="nav">
+
+        <img class="logo" src="c:\Users\Techno\Downloads\Gold Cream Elegant Minimalist Jewelry Logo (2) (1).png" alt="Jewelry Logo">
+
+        <a href="index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./collection.html">Collection</a>
+        <a href="./survices.html">survices</a>
+        <a href="./contact.html">Contact</a>
+
+        <a class="btn" href="./contact.html">Contact Us</a>
+
+    </nav>
+</header>
+
+<main>
+
+    <!-- Main Banner -->
+    <section>
+        <div class="main">
+            <div class="main1-heading">Our Collection</div>
+            <h1 class="main-heading">Luxury Redefined</h1>
+            <h2 class="sub-heading">Crafted with love. Designed for you.</h2>
+            <button class="btn-2">shop now</button>
+        </div>
+    </section>
+
+    <!-- Our Collection -->
+    <section>
+        <div class="container">
+            <div class="row">
+
+                <h1 class="heading">Our Collection</h1>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./card-1.png" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Necklaces</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./card-2.png" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Earrings</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./card-3.png" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Bangle</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./cared-4.png" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Rings</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Bridal Jewellery -->
+    <section>
+        <div class="container">
+            <div class="row">
+
+                <h1 class="heading">bridal Jewelry</h1>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./card-5.png" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Necklaces</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./card-6.png" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Earrings</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./card-7.png" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Bangle</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./card-8.png" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Rings</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Simple Jewellery -->
+    <section>
+        <div class="container">
+            <div class="row">
+
+                <h1 class="heading">simple Jewelry</h1>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./card-10.png" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Necklaces</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./card-14.jpg" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Earrings</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./card-13.jpg" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Bangle</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./card-15.jpg" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Rings</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Selling -->
+    <section>
+        <div class="container">
+            <div class="row">
+
+                <h1 class="heading">Best selling</h1>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./card-16.png" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Necklaces</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./card-17.png" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Rings</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./card-19.png" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Bangle</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="card">
+                        <img class="card-img-top" src="./card-18.png" alt="">
+                        <div class="card-body">
+                            <h4 class="card-title">Earrings</h4>
+                            <button class="btnn-2">shop now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>waniya</h2>
+            <p>Discover timeless beauty with our elegant jewellery collection. Every piece is designed to make your special moments unforgettable.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#">Home</a>
+            <a href="#">About Us</a>
+            <a href="#">Shop</a>
+            <a href="#">Collections</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Customer Care</h3>
+            <a href="#">My Account</a>
+            <a href="#">Shopping Policy</a>
+            <a href="#">Return & Exchange</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">FAQs</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>📍 Karachi, Pakistan</p>
+            <p>📧 waniya@gmail.com</p>
+            <p>📞 +92 300 1234567</p>
+            <h3>Follow Us</h3>
+            <p>Instagram &nbsp; Facebook &nbsp; Pinterest</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 waniya Jewellery. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

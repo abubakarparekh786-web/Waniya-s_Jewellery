@@ -1,0 +1,898 @@
+
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+
+    <title>About</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <style>
+
+        .logo {
+            height: 100px;
+            width: 100px;
+            object-fit: contain;
+            color: #D4AF6A;
+        }
+
+        .nav {
+            background-color: #402718;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 10px 30px;
+        }
+
+        .nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            color: white;
+        }
+
+        .nav:hover {
+            color: black;
+        }
+
+        .btn {
+            border-radius: 20px;
+            color: #EEE5D8;
+            background-color: #402718;
+            border-color: #EEE5D8;
+            padding: 10px 22px;
+        }
+
+        .btn:hover {
+            background-color: white;
+            color: #302820;
+            border-color: #402718;
+        }
+
+        .main-heading {
+            padding-left: 51%;
+            padding-top: 5%;
+            font-size: 510%;
+            font-weight: 400;
+            font-family: 'Times New Roman', Times, serif;
+            color: #ffffff;
+        }
+
+        .sub-heading {
+            color: #ffffff;
+            padding-left: 55%;
+            font-size: 23px;
+            padding-top: 3%;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .main {
+            background-image: url(./abo-img.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 400px;
+            margin: 10px;
+        }
+
+        .img-1 {
+            height: 300px;
+            width: 90%;
+        }
+
+        p {
+            font-family: 'Times New Roman', Times, serif;
+            color: #402718;
+            font-size: 20px;
+        }
+
+        h1 {
+            color: #3b2213;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .services-card {
+            border: 1.4px solid;
+            height: 300px;
+            border-radius: 10px;
+        }
+
+        .serivces-icon {
+            font-size: 60px;
+            text-align: center;
+            color: #402718;
+        }
+
+        .services-text {
+            text-align: center;
+            padding-top: 10px;
+            font-weight: 800;
+            font-size: 30px;
+            color: #402718;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .serivces-para {
+            color: #402718;
+            font-size: 20px;
+            padding: 30px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .serivces {
+            margin: 20px;
+        }
+
+        .services-card:hover {
+            background-color: rgba(167, 163, 158, 0.829);
+        }
+
+        .text {
+            text-align: center;
+        }
+
+        .whyus {
+            margin: 20px;
+        }
+
+        .why-img {
+            height: 270px;
+            width: 90%;
+        }
+
+        h2 {
+            color: #402718;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        h4 {
+            color: #402718;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .para {
+            color: #311c0f;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 20px;
+        }
+
+        .last-ban {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+
+
+        /* FOOTER */
+
+        .footer {
+            background: #2B1A14;
+            color: #E8D9C8;
+            padding: 55px 7% 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+            gap: 40px;
+        }
+
+        .footer h2 {
+            color: #D6AD76;
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
+
+        .footer h3 {
+            color: #D6AD76;
+            font-size: 18px;
+            margin-bottom: 22px;
+        }
+
+        .footer p {
+            font-size: 14px;
+            line-height: 1.9;
+            color: #D5C5B5;
+        }
+
+        .footer-links a {
+            display: block;
+            color: #D5C5B5;
+            text-decoration: none;
+            margin-bottom: 13px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #D6AD76;
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #6B5140;
+            text-align: center;
+            margin-top: 45px;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            font-size: 13px;
+        }
+
+
+        /* =================================
+           RESPONSIVE DESIGN
+           ================================= */
+
+
+        /* TABLET AND SMALL LAPTOP */
+
+        @media (max-width: 991px) {
+
+            .nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+                padding: 10px 15px;
+            }
+
+            .logo {
+                height: 75px;
+                width: 75px;
+            }
+
+            .nav a {
+                font-size: 16px;
+                margin: 5px 10px;
+            }
+
+            .main {
+                height: 350px;
+                background-position: center;
+            }
+
+            .main-heading {
+                padding-left: 40%;
+                padding-top: 8%;
+                font-size: 60px;
+            }
+
+            .sub-heading {
+                padding-left: 42%;
+                font-size: 20px;
+            }
+
+            .img-1 {
+                width: 100%;
+                height: 280px;
+                object-fit: cover;
+            }
+
+            .services-card {
+                height: 320px;
+                margin-bottom: 20px;
+            }
+
+            .services-text {
+                font-size: 25px;
+            }
+
+            .serivces-para {
+                font-size: 17px;
+                padding: 20px;
+            }
+
+            .why-img {
+                width: 100%;
+                height: 270px;
+                object-fit: cover;
+            }
+
+            .last-ban {
+                height: 320px;
+            }
+
+            .footer-container {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px;
+            }
+        }
+
+
+        /* MOBILE */
+
+        @media (max-width: 767px) {
+
+            .nav {
+                flex-direction: column;
+                padding: 15px 10px;
+                gap: 8px;
+            }
+
+            .logo {
+                height: 70px;
+                width: 70px;
+            }
+
+            .nav a {
+                font-size: 15px;
+                margin: 5px;
+            }
+
+            .nav .btn {
+                padding: 8px 20px;
+            }
+
+            .main {
+                height: 300px;
+                margin: 5px;
+                background-position: center;
+                background-size: cover;
+            }
+
+            .main-heading {
+                padding-left: 0;
+                padding-top: 18%;
+                font-size: 45px;
+                text-align: center;
+            }
+
+            .sub-heading {
+                padding-left: 0;
+                padding-top: 3%;
+                font-size: 17px;
+                text-align: center;
+            }
+
+            .img-1 {
+                width: 100%;
+                height: 260px;
+                object-fit: cover;
+                margin-bottom: 20px;
+            }
+
+            .container {
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+            .container h1 {
+                font-size: 27px;
+            }
+
+            .container p {
+                font-size: 17px;
+                line-height: 1.7;
+            }
+
+            .serivces {
+                margin: 15px;
+            }
+
+            .serivces .text {
+                font-size: 28px;
+                margin-bottom: 20px;
+            }
+
+            .services-card {
+                height: auto;
+                min-height: 260px;
+                margin-bottom: 20px;
+                padding-bottom: 15px;
+            }
+
+            .serivces-icon {
+                font-size: 50px;
+            }
+
+            .services-text {
+                font-size: 25px;
+            }
+
+            .serivces-para {
+                font-size: 17px;
+                padding: 20px;
+                text-align: center;
+            }
+
+            .whyus {
+                margin: 15px;
+            }
+
+            .why-img {
+                width: 100%;
+                height: 250px;
+                object-fit: cover;
+                margin-bottom: 20px;
+            }
+
+            .whyus h2 {
+                font-size: 27px;
+            }
+
+            .whyus h4 {
+                font-size: 20px;
+            }
+
+            .para {
+                font-size: 17px;
+                line-height: 1.7;
+            }
+
+            .last-ban {
+                width: 100%;
+                height: 250px;
+                object-fit: cover;
+            }
+
+            .footer {
+                padding: 35px 20px 15px;
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .footer h2 {
+                font-size: 26px;
+            }
+
+            .footer h3 {
+                font-size: 17px;
+            }
+
+            .footer p {
+                font-size: 13px;
+            }
+
+            .footer-bottom {
+                margin-top: 25px;
+            }
+        }
+
+
+        /* SMALL MOBILE */
+
+        @media (max-width: 480px) {
+
+            .nav {
+                padding: 10px 5px;
+            }
+
+            .nav a {
+                font-size: 14px;
+                margin: 4px 6px;
+            }
+
+            .main {
+                height: 250px;
+            }
+
+            .main-heading {
+                padding-top: 18%;
+                font-size: 35px;
+            }
+
+            .sub-heading {
+                font-size: 14px;
+                padding: 10px;
+            }
+
+            .img-1 {
+                height: 220px;
+            }
+
+            .container h1 {
+                font-size: 24px;
+            }
+
+            .container p {
+                font-size: 15px;
+            }
+
+            .services-card {
+                min-height: 250px;
+            }
+
+            .services-text {
+                font-size: 22px;
+            }
+
+            .serivces-para {
+                font-size: 15px;
+                padding: 15px;
+            }
+
+            .why-img {
+                height: 220px;
+            }
+
+            .whyus h2 {
+                font-size: 24px;
+            }
+
+            .whyus h4 {
+                font-size: 18px;
+            }
+
+            .para {
+                font-size: 15px;
+            }
+
+            .last-ban {
+                height: 200px;
+            }
+
+            .footer {
+                padding: 30px 15px 15px;
+            }
+
+            .footer-bottom p {
+                font-size: 11px;
+            }
+        }
+
+
+        /* EXTRA SMALL MOBILE */
+
+        @media (max-width: 360px) {
+
+            .main {
+                height: 220px;
+            }
+
+            .main-heading {
+                font-size: 29px;
+                padding-top: 20%;
+            }
+
+            .sub-heading {
+                font-size: 12px;
+            }
+
+            .nav a {
+                font-size: 13px;
+                margin: 3px 5px;
+            }
+
+            .services-text {
+                font-size: 20px;
+            }
+
+            .serivces-para {
+                font-size: 14px;
+            }
+
+            .last-ban {
+                height: 180px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <nav class="nav">
+
+            <img class="logo"
+                src="c:\Users\Techno\Downloads\Gold Cream Elegant Minimalist Jewelry Logo (2) (1).png"
+                alt="Jewelry Logo">
+
+            <a href="index.html">Home</a>
+
+            <a href="./about.html">About</a>
+
+            <a href="./collection.html">Collection</a>
+
+            <a href="./survices.html">survices</a>
+
+            <a href="./contact.html">Contact</a>
+
+            <a class="btn" href="">
+                Contact Us
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- ABOUT BANNER -->
+
+        <section>
+
+            <div class="main">
+
+                <h1 class="main-heading">
+                    ABOUT US
+                </h1>
+
+                <h2 class="sub-heading">
+                    Where Elegance Meets Timeless Beauty
+                </h2>
+
+            </div>
+
+        </section>
+
+
+        <!-- JOURNEY SECTION -->
+
+        <section>
+
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="col-lg-6">
+
+                        <img class="img-1" src="./img.jpg" alt="">
+
+                    </div>
+
+                    <div class="col-lg-6">
+
+                        <h1>A Journey of Elegance</h1>
+
+                        <p>
+                            we believe jewellery is more than just an accessory —
+                            it's a reflection of your emotions, your style and your
+                            special moments. Our journey began with a simple idea:
+                            to bring timeless beauty and exceptional craftsmanship
+                            together, creating pieces that are cherished for a lifetime.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- OUR VALUE -->
+
+        <section class="serivces">
+
+            <h1 class="text">Our Value</h1>
+
+            <div class="container">
+
+                <div class="row">
+
+                    <!-- CARD 1 -->
+
+                    <div class="col-lg-4">
+
+                        <div class="services-card">
+
+                            <div class="serivces-icon">◇</div>
+
+                            <div class="services-text">
+                                Timeless Quality
+                            </div>
+
+                            <div class="serivces-para">
+                                We focus on quality craftsmanship and carefully
+                                selected materials to bring you jewellery that lasts.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CARD 2 -->
+
+                    <div class="col-lg-4">
+
+                        <div class="services-card">
+
+                            <div class="serivces-icon">♡</div>
+
+                            <div class="services-text">
+                                Trust & Transparency
+                            </div>
+
+                            <div class="serivces-para">
+                                Your trust matters to us. We believe in honest
+                                service and a reliable shopping experience.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CARD 3 -->
+
+                    <div class="col-lg-4">
+
+                        <div class="services-card">
+
+                            <div class="serivces-icon">✧</div>
+
+                            <div class="services-text">
+                                Elegance in Every Detail
+                            </div>
+
+                            <div class="serivces-para">
+                                Every design reflects beauty, creativity and
+                                attention to the smallest details.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WHY CHOOSE US -->
+
+        <section class="whyus">
+
+            <div class="container">
+
+                <div class="row">
+
+                    <!-- IMAGE -->
+
+                    <div class="col-lg-6">
+
+                        <img class="why-img" src="./why-img.png" alt="">
+
+                    </div>
+
+
+                    <!-- TEXT -->
+
+                    <div class="col-lg-6">
+
+                        <h2>WHY CHOOSE US</h2>
+
+                        <h4>More Than Just Jewellery</h4>
+
+                        <p class="para">
+                            we bring you a beautiful collection of jewellery
+                            that combines quality, elegance and affordability.
+                            From everyday accessories to special occasion designs,
+                            every piece is chosen to make you feel confident and special.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LAST BANNER -->
+
+        <section>
+
+            <img class="last-ban" src="./img-ban.png" alt="">
+
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+
+                <h2>waniya</h2>
+
+                <p>
+                    Discover timeless beauty with our elegant jewellery collection.
+                    Every piece is designed to make your special moments unforgettable.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="#">Home</a>
+
+                <a href="#">About Us</a>
+
+                <a href="#">Shop</a>
+
+                <a href="#">Collections</a>
+
+                <a href="#">Contact Us</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Customer Care</h3>
+
+                <a href="#">My Account</a>
+
+                <a href="#">Shopping Policy</a>
+
+                <a href="#">Return & Exchange</a>
+
+                <a href="#">Privacy Policy</a>
+
+                <a href="#">FAQs</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>📍 Karachi, Pakistan</p>
+
+                <p>📧 waniya@gmail.com</p>
+
+                <p>📞 +92 300 1234567</p>
+
+                <h3>Follow Us</h3>
+
+                <p>Instagram &nbsp; Facebook &nbsp; Pinterest</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 waniya Jewellery. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,317 @@
+
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <title>Contact</title>
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous"
+    />
+
+    <style>
+
+        .logo {
+            height: 100px;
+            width: 100px;
+            object-fit: contain;
+            color: #D4AF6A;
+        }
+
+        .nav {
+            background-color: #402718;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 10px 30px;
+        }
+
+        .nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            color: white;
+        }
+
+        .nav:hover {
+            color: black;
+        }
+
+        .btn {
+            border-radius: 20px;
+            color: #EEE5D8;
+            background-color: #402718;
+            border-color: #EEE5D8;
+            padding: 10px 22px;
+        }
+
+        .btn:hover {
+            background-color: white;
+            color: #302820;
+            border-color: #402718;
+        }
+
+        body {
+            background-image: url(./body.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-blend-mode: multiply;
+            background-color: rgba(0, 0, 0, 0.493);
+            min-height: 600px;
+            margin-top: 10px;
+        }
+
+        label {
+            font-family: 'Times New Roman', Times, serif;
+            color: white;
+            margin-left: 10px;
+            font-size: 20px;
+            margin: 10px;
+        }
+
+        form {
+            margin-left: 23%;
+            border-radius: 10px;
+            border: 3px;
+            border-color: white;
+            width: 50%;
+            margin-top: 20px;
+        }
+
+
+        /* Responsive CSS */
+
+        @media (max-width: 991px) {
+
+            .nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px;
+            }
+
+            .nav a {
+                margin: 5px 8px;
+                font-size: 16px;
+            }
+
+            form {
+                margin-left: auto;
+                margin-right: auto;
+                width: 70%;
+            }
+
+        }
+
+
+        /* Tablet and Mobile */
+
+        @media (max-width: 767px) {
+
+            .logo {
+                height: 80px;
+                width: 80px;
+            }
+
+            .nav {
+                flex-direction: column;
+                padding: 15px 10px;
+                gap: 5px;
+            }
+
+            .nav a {
+                font-size: 16px;
+                margin: 5px;
+            }
+
+            body {
+                min-height: 100vh;
+                background-position: center;
+                background-size: cover;
+            }
+
+            form {
+                width: 85%;
+                margin: 25px auto;
+            }
+
+            label {
+                font-size: 18px;
+            }
+
+        }
+
+
+        /* Small Mobile */
+
+        @media (max-width: 480px) {
+
+            .logo {
+                height: 70px;
+                width: 70px;
+            }
+
+            .nav a {
+                font-size: 14px;
+                margin: 4px;
+            }
+
+            form {
+                width: 90%;
+                margin-top: 20px;
+            }
+
+            label {
+                font-size: 17px;
+            }
+
+            .form-control {
+                font-size: 14px;
+            }
+
+        }
+
+
+        /* Extra Small Mobile */
+
+        @media (max-width: 360px) {
+
+            .nav a {
+                font-size: 13px;
+                margin: 3px;
+            }
+
+            form {
+                width: 94%;
+            }
+
+            label {
+                font-size: 16px;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <header>
+
+        <nav class="nav">
+
+            <img class="logo"
+                src="c:\Users\Techno\Downloads\Gold Cream Elegant Minimalist Jewelry Logo (2) (1).png"
+                alt="Jewelry Logo">
+
+            <a href="home.html">Home</a>
+
+            <a href="./about.html">About</a>
+
+            <a href="./collection.html">Collection</a>
+
+            <a href="./survices.html">survices</a>
+
+            <a href="./contact.html">Contact</a>
+
+            <a class="btn" href="">
+                Contact Us
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <form action="./index.html">
+
+            <div class="mb-3">
+
+                <label for="name" class="form-label">Name</label>
+
+                <input
+                    type="text"
+                    class="form-control"
+                    name="name"
+                    id="name"
+                    placeholder="Enter your Name"
+                />
+
+            </div>
+
+
+            <div class="mb-3">
+
+                <label for="email" class="form-label">email</label>
+
+                <input
+                    type="text"
+                    class="form-control"
+                    name="email"
+                    id="email"
+                    placeholder="Enter your Email"
+                />
+
+            </div>
+
+
+            <div class="mb-3">
+
+                <label for="number" class="form-label">Number</label>
+
+                <input
+                    type="number"
+                    class="form-control"
+                    name="number"
+                    id="number"
+                    placeholder="Enter your Number"
+                />
+
+            </div>
+
+
+            <div class="mb-3">
+
+                <label for="address" class="form-label">Address</label>
+
+                <input
+                    type="text"
+                    class="form-control"
+                    name="address"
+                    id="address"
+                    placeholder="Enter your Address"
+                />
+
+            </div>
+
+        </form>
+
+    </main>
+
+
+    <footer>
+        <!-- place footer here -->
+    </footer>
+
+
+    <!-- Bootstrap JavaScript Bundle (includes Popper) -->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous">
+    </script>
+
+</body>
+</html>

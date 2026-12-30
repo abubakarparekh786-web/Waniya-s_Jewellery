@@ -1,0 +1,995 @@
+
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <title>Jewelry Home</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <style>
+
+        .logo {
+            height: 100px;
+            width: 100px;
+            object-fit: contain;
+            color: #D4AF6A;
+        }
+
+        .nav {
+            background-color: #402718;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 10px 30px;
+        }
+
+        .nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            color: white;
+        }
+
+        .nav:hover {
+            color: black;
+        }
+
+        .btn {
+            border-radius: 20px;
+            color: #EEE5D8;
+            background-color: #402718;
+            border-color: #EEE5D8;
+            padding: 10px 22px;
+        }
+
+        .btn:hover {
+            background-color: white;
+            color: #302820;
+            border-color: #402718;
+        }
+
+        .main-heading {
+            padding-left: 13%;
+            font-size: 400%;
+            font-weight: 950;
+            font-family: 'Times New Roman', Times, serif;
+            color: #3B2518;
+        }
+
+        .main {
+            background-image: url(./banner-1.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 600px;
+            margin: 10px;
+        }
+
+        .main1-heading {
+            color: #EEE5D8;
+            font-size: 100%;
+            font-weight: 800;
+            font-family: 'Times New Roman', Times, serif;
+            padding-left: 25%;
+            padding-top: 10%;
+        }
+
+        .sub-heading {
+            color: #402718;
+            font-size: 170%;
+            font-weight: 800;
+            font-family: 'Times New Roman', Times, serif;
+            padding-left: 14%;
+        }
+
+        .btn-2 {
+            border-radius: 20px;
+            color: #EEE5D8;
+            background-color: #402718;
+            width: 10%;
+            border-color: #EEE5D8;
+            margin-left: 23%;
+            margin-top: 10px;
+        }
+
+        .btnn-2 {
+            border-radius: 20px;
+            color: #EEE5D8;
+            background-color: #402718;
+            width: 50%;
+            border-color: #EEE5D8;
+        }
+
+        .card-img-top {
+            height: 250px;
+            transition: transform 0.6s ease-in-out;
+        }
+
+        .heading {
+            text-align: center;
+            color: #402718;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .card-title {
+            color: #402718;
+            font-family: 'Times New Roman', Times, serif;
+            margin-left: 10px;
+        }
+
+        .card-img-top:hover {
+            transform: scale(1.1);
+        }
+
+        .abo-img {
+            height: 300px;
+            width: 93%;
+        }
+
+        .container {
+            margin-top: 20px;
+        }
+
+        p {
+            color: #402718;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 15px;
+        }
+
+        h1 {
+            color: #402718;
+        }
+
+        .btn-3 {
+            border-radius: 20px;
+            color: #EEE5D8;
+            background-color: #402718;
+            width: 30%;
+            border-color: #EEE5D8;
+            margin-left: 2%;
+            margin-top: 10px;
+        }
+
+        .last-head {
+            padding-left: 38%;
+            padding-top: 5%;
+            font-size: 40px;
+            font-weight: 500;
+            color: white;
+        }
+
+        .last-sub {
+            color: white;
+            padding-left: 40%;
+        }
+
+        .last {
+            background-image: url(./last-2.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 350px;
+            background-color: rgba(0, 0, 0, 0.356);
+            background-blend-mode: multiply;
+            margin: 10px;
+        }
+
+        /* FOOTER */
+
+        .footer {
+            background: #2B1A14;
+            color: #E8D9C8;
+            padding: 55px 7% 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+            gap: 40px;
+        }
+
+        .footer h2 {
+            color: #D6AD76;
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
+
+        .footer h3 {
+            color: #D6AD76;
+            font-size: 18px;
+            margin-bottom: 22px;
+        }
+
+        .footer p {
+            font-size: 14px;
+            line-height: 1.9;
+            color: #D5C5B5;
+        }
+
+        .footer-links a {
+            display: block;
+            color: #D5C5B5;
+            text-decoration: none;
+            margin-bottom: 13px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #D6AD76;
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #6B5140;
+            text-align: center;
+            margin-top: 45px;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            font-size: 13px;
+        }
+
+
+        /* ==================================
+           RESPONSIVE DESIGN
+           ================================== */
+
+        /* Tablets and small laptops */
+
+        @media (max-width: 991px) {
+
+            .nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+                padding: 10px 15px;
+            }
+
+            .logo {
+                height: 75px;
+                width: 75px;
+            }
+
+            .nav a {
+                font-size: 16px;
+                margin: 5px 10px;
+            }
+
+            .main {
+                height: 500px;
+            }
+
+            .main-heading {
+                font-size: 55px;
+                padding-left: 8%;
+            }
+
+            .main1-heading {
+                padding-left: 15%;
+                padding-top: 12%;
+            }
+
+            .sub-heading {
+                padding-left: 8%;
+                font-size: 23px;
+            }
+
+            .btn-2 {
+                width: auto;
+                padding: 10px 25px;
+                margin-left: 10%;
+            }
+
+            .col-lg-3 {
+                width: 50%;
+                margin-bottom: 20px;
+            }
+
+            .abo-img {
+                width: 100%;
+                height: 300px;
+                object-fit: cover;
+            }
+
+            .btn-3 {
+                width: auto;
+                padding: 10px 25px;
+            }
+
+            .last-head {
+                padding-left: 0;
+                text-align: center;
+                padding-top: 10%;
+                font-size: 35px;
+            }
+
+            .last-sub {
+                padding-left: 0;
+                text-align: center;
+            }
+
+            .footer-container {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px;
+            }
+        }
+
+
+        /* Mobile screens */
+
+        @media (max-width: 767px) {
+
+            .nav {
+                flex-direction: column;
+                padding: 15px 10px;
+                gap: 8px;
+            }
+
+            .logo {
+                height: 70px;
+                width: 70px;
+            }
+
+            .nav a {
+                font-size: 15px;
+                margin: 5px;
+            }
+
+            .nav .btn {
+                padding: 8px 20px;
+            }
+
+            .main {
+                height: 420px;
+                margin: 5px;
+                background-position: center;
+                background-size: cover;
+            }
+
+            .main1-heading {
+                padding-left: 0;
+                padding-top: 25%;
+                text-align: center;
+                font-size: 15px;
+            }
+
+            .main-heading {
+                padding-left: 0;
+                font-size: 38px;
+                text-align: center;
+            }
+
+            .sub-heading {
+                padding-left: 0;
+                font-size: 18px;
+                text-align: center;
+            }
+
+            .btn-2 {
+                display: block;
+                margin: 15px auto;
+                width: auto;
+                padding: 9px 25px;
+            }
+
+            .heading {
+                font-size: 27px;
+                margin-bottom: 20px;
+            }
+
+            .col-lg-3 {
+                width: 100%;
+                margin-bottom: 20px;
+            }
+
+            .card {
+                width: 100%;
+            }
+
+            .card-img-top {
+                height: 250px;
+                object-fit: cover;
+            }
+
+            .btnn-2 {
+                width: 100%;
+                padding: 8px;
+            }
+
+            .abo-img {
+                width: 100%;
+                height: 250px;
+                object-fit: cover;
+                margin-bottom: 20px;
+            }
+
+            .container {
+                padding-left: 12px;
+                padding-right: 12px;
+            }
+
+            .container h1 {
+                font-size: 27px;
+            }
+
+            .container p {
+                font-size: 14px;
+                line-height: 1.7;
+            }
+
+            .btn-3 {
+                width: auto;
+                padding: 10px 20px;
+                margin-left: 0;
+            }
+
+            .last {
+                height: 250px;
+                margin: 5px;
+                background-position: center;
+                background-size: cover;
+            }
+
+            .last-head {
+                padding: 65px 10px 0;
+                font-size: 28px;
+            }
+
+            .last-sub {
+                padding: 10px;
+                font-size: 18px;
+                text-align: center;
+            }
+
+            .footer {
+                padding: 35px 20px 15px;
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .footer h2 {
+                font-size: 26px;
+            }
+
+            .footer h3 {
+                font-size: 17px;
+            }
+
+            .footer p {
+                font-size: 13px;
+            }
+
+            .footer-bottom {
+                margin-top: 25px;
+            }
+        }
+
+
+        /* Small mobile screens */
+
+        @media (max-width: 480px) {
+
+            .nav {
+                padding: 10px 5px;
+            }
+
+            .nav a {
+                font-size: 14px;
+                margin: 4px 6px;
+            }
+
+            .main {
+                height: 350px;
+            }
+
+            .main1-heading {
+                padding-top: 23%;
+                font-size: 13px;
+            }
+
+            .main-heading {
+                font-size: 30px;
+            }
+
+            .sub-heading {
+                font-size: 15px;
+                padding: 0 5px;
+            }
+
+            .btn-2 {
+                font-size: 13px;
+                padding: 8px 20px;
+            }
+
+            .heading {
+                font-size: 24px;
+            }
+
+            .card-img-top {
+                height: 220px;
+            }
+
+            .card-title {
+                font-size: 19px;
+            }
+
+            .last {
+                height: 220px;
+            }
+
+            .last-head {
+                padding-top: 55px;
+                font-size: 24px;
+            }
+
+            .last-sub {
+                font-size: 15px;
+            }
+
+            .footer {
+                padding: 30px 15px 15px;
+            }
+
+            .footer-bottom p {
+                font-size: 11px;
+            }
+        }
+
+
+        /* Extra small mobile screens */
+
+        @media (max-width: 360px) {
+
+            .main {
+                height: 320px;
+            }
+
+            .main-heading {
+                font-size: 26px;
+            }
+
+            .sub-heading {
+                font-size: 13px;
+            }
+
+            .main1-heading {
+                font-size: 12px;
+            }
+
+            .nav a {
+                font-size: 13px;
+                margin: 3px 5px;
+            }
+
+            .last-head {
+                font-size: 21px;
+            }
+
+            .last-sub {
+                font-size: 14px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="nav">
+
+            <img class="logo"
+                src="c:\Users\Techno\Downloads\Gold Cream Elegant Minimalist Jewelry Logo (2) (1).png"
+                alt="Jewelry Logo">
+
+            <a href="home.html">Home</a>
+
+            <a href="./about.html">About</a>
+
+            <a href="./collection.html">Collection</a>
+
+            <a href="./survices.html">survices</a>
+
+            <a href="./contact.html">Contact</a>
+
+            <a class="btn" href="">
+                Contact Us
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section>
+
+            <div class="main">
+
+                <div class="main1-heading">
+                    TIMELESS ELEGANCE
+                </div>
+
+                <h1 class="main-heading">
+                    Luxury Redefined
+                </h1>
+
+                <h2 class="sub-heading">
+                    Crafted with love. Designed for you.
+                </h2>
+
+                <button class="btn-2">
+                    shop now
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SHOP BY CATEGORY -->
+
+        <section>
+
+            <div class="container">
+
+                <div class="row">
+
+                    <h1 class="heading">Shop By Category</h1>
+
+                    <!-- Card 1 -->
+
+                    <div class="col-lg-3">
+
+                        <div class="card">
+
+                            <img class="card-img-top" src="./card-1.png" alt="">
+
+                            <div class="card-body">
+
+                                <h4 class="card-title">Necklaces</h4>
+
+                                <button class="btnn-2">shop now</button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Card 2 -->
+
+                    <div class="col-lg-3">
+
+                        <div class="card">
+
+                            <img class="card-img-top" src="./card-2.png" alt="">
+
+                            <div class="card-body">
+
+                                <h4 class="card-title">Earrings</h4>
+
+                                <button class="btnn-2">shop now</button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Card 3 -->
+
+                    <div class="col-lg-3">
+
+                        <div class="card">
+
+                            <img class="card-img-top" src="./card-3.png" alt="">
+
+                            <div class="card-body">
+
+                                <h4 class="card-title">Bangle</h4>
+
+                                <button class="btnn-2">shop now</button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Card 4 -->
+
+                    <div class="col-lg-3">
+
+                        <div class="card">
+
+                            <img class="card-img-top" src="./cared-4.png" alt="">
+
+                            <div class="card-body">
+
+                                <h4 class="card-title">Rings</h4>
+
+                                <button class="btnn-2">shop now</button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section>
+
+            <div class="container">
+
+                <div class="row">
+
+                    <div class="col-lg-6">
+
+                        <img class="abo-img" src="./about our brand.png" alt="">
+
+                    </div>
+
+                    <div class="col-lg-6">
+
+                        <h1>About Our Brand</h1>
+
+                        <p>
+                            Discover the beauty of timeless jewellery with our exclusive collection.
+                            Each piece is carefully designed to add elegance, charm, and a touch of
+                            luxury to your everyday style.
+                            From delicate necklaces to stunning earrings, find the perfect jewellery
+                            that makes every moment special.
+                        </p>
+
+                        <button class="btn-3">
+                            More About brand
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCTS SECTION -->
+
+        <section>
+
+            <div class="container">
+
+                <div class="row">
+
+                    <!-- Card 1 -->
+
+                    <div class="col-lg-3">
+
+                        <div class="card">
+
+                            <img class="card-img-top" src="./card-8.png" alt="Title">
+
+                            <div class="card-body">
+
+                                <h4 class="card-title">Rings</h4>
+
+                                <p class="card-text">3,499</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Card 2 -->
+
+                    <div class="col-lg-3">
+
+                        <div class="card">
+
+                            <img class="card-img-top" src="./card-5.png" alt="">
+
+                            <div class="card-body">
+
+                                <h4 class="card-title">Necklaces</h4>
+
+                                <p class="card-text">Rs. 14,999</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Card 3 -->
+
+                    <div class="col-lg-3">
+
+                        <div class="card">
+
+                            <img class="card-img-top" src="./card-6.png" alt="">
+
+                            <div class="card-body">
+
+                                <h4 class="card-title">Earrings</h4>
+
+                                <p class="card-text">1,299</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Card 4 -->
+
+                    <div class="col-lg-3">
+
+                        <div class="card">
+
+                            <img class="card-img-top" src="./card-7.png" alt="Title">
+
+                            <div class="card-body">
+
+                                <h4 class="card-title">Bangle</h4>
+
+                                <p class="card-text">2,499</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL BANNER -->
+
+        <section>
+
+            <div class="last">
+
+                <h1 class="last-head">
+                    Elegance That Speaks
+                </h1>
+
+                <h3 class="last-sub">
+                    Without Saying a Word.
+                </h3>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+
+                <h2>waniya</h2>
+
+                <p>
+                    Discover timeless beauty with our elegant jewellery collection.
+                    Every piece is designed to make your special moments unforgettable.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="#">Home</a>
+
+                <a href="#">About Us</a>
+
+                <a href="#">Shop</a>
+
+                <a href="#">Collections</a>
+
+                <a href="#">Contact Us</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Customer Care</h3>
+
+                <a href="#">My Account</a>
+
+                <a href="#">Shopping Policy</a>
+
+                <a href="#">Return & Exchange</a>
+
+                <a href="#">Privacy Policy</a>
+
+                <a href="#">FAQs</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>📍 Karachi, Pakistan</p>
+
+                <p>📧 waniya@gmail.com</p>
+
+                <p>📞 +92 300 1234567</p>
+
+                <h3>Follow Us</h3>
+
+                <p>Instagram &nbsp; Facebook &nbsp; Pinterest</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 waniya Jewellery. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
